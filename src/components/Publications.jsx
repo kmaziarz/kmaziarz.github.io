@@ -61,9 +61,9 @@ export default function Publications() {
   ];
 
   return (
-    <section id="publications" className="bg-gray-900 text-gray-200">
-      <div className="px-4">
-        <h2 className="text-2xl font-bold mb-5 border-b border-gray-700 pb-2">
+    <section id="publications" className="py-8 scroll-mt-24">
+      <div className="bg-gray-800/40 backdrop-blur-sm rounded-2xl p-8 md:p-10 border border-gray-700/50 shadow-xl">
+        <h2 className="text-2xl font-bold mb-8 text-gray-100">
           Publications
         </h2>
 
@@ -71,33 +71,33 @@ export default function Publications() {
           {publications.map((pub, index) => (
             <div
               key={index}
-              className="bg-gray-800 p-6 rounded-l shadow-md transition-all duration-300 hover:shadow-xl hover:scale-[1.01]"
+              className="bg-gradient-to-br from-gray-700/30 to-gray-800/30 p-6 md:p-8 rounded-xl shadow-lg transition-all duration-300 hover:shadow-2xl hover:scale-[1.01] border border-gray-700/50 hover:border-green-500/40"
             >
-              <h3 className="text-xl font-semibold mb-2">{pub.title}</h3>
-              <p className="text-xs text-gray-300 mb-2">
+              <h3 className="text-xl font-semibold mb-3 text-gray-100 leading-tight">{pub.title}</h3>
+              <p className="text-xs text-gray-400 mb-3">
                 {pub.authors.split(', ').map((name, i, arr) => (
                   <span key={i}>
-                    <span className={name.includes('Maziarz') ? 'underline' : ''}>{name}</span>
+                    <span className={name.includes('Maziarz') ? 'text-blue-400 font-semibold' : ''}>{name}</span>
                     {i < arr.length - 1 ? ', ' : ''}
                   </span>
                 ))}
               </p>
-              <p className="text-gray-300 mb-4">{pub.description}</p>
+              <p className="text-gray-300 mb-5 leading-relaxed">{pub.description}</p>
 
-              <div className="flex flex-col md:flex-row text-sm">
-                <span className="inline-block w-full md:w-48 text-center bg-gray-700 px-2 py-1 rounded-full text-gray-200 mb-3 md:mb-0 md:mr-4">
+              <div className="flex flex-col md:flex-row md:items-center gap-3 text-sm">
+                <span className="inline-block px-4 py-2 text-sm font-semibold text-center bg-green-500/20 rounded-full text-green-300 border border-green-500/30">
                   {pub.conference}
                 </span>
 
-                <div className="flex flex-wrap gap-4 justify-center md:justify-start text-xs md:text-sm">
+                <div className="flex flex-wrap gap-2 text-sm">
                   {pub.link && (
                     <a
                       href={pub.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-purple-300 hover:underline"
+                      className="px-3 py-1.5 bg-purple-500/20 text-purple-300 rounded-lg hover:bg-purple-500/30 transition-colors duration-200 border border-purple-500/30"
                     >
-                      Paper
+                      📄 Paper
                     </a>
                   )}
                   {pub.code && (
@@ -105,9 +105,9 @@ export default function Publications() {
                       href={pub.code}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-blue-300 hover:underline"
+                      className="px-3 py-1.5 bg-blue-500/20 text-blue-300 rounded-lg hover:bg-blue-500/30 transition-colors duration-200 border border-blue-500/30"
                     >
-                      Code
+                      💻 Code
                     </a>
                   )}
                   {pub.blog && (
@@ -115,9 +115,9 @@ export default function Publications() {
                       href={pub.blog}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-green-300 hover:underline"
+                      className="px-3 py-1.5 bg-green-500/20 text-green-300 rounded-lg hover:bg-green-500/30 transition-colors duration-200 border border-green-500/30"
                     >
-                      Blogpost
+                      ✍️ Blog
                     </a>
                   )}
                   {pub.talk && (
@@ -125,9 +125,9 @@ export default function Publications() {
                       href={pub.talk}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-orange-300 hover:underline"
+                      className="px-3 py-1.5 bg-orange-500/20 text-orange-300 rounded-lg hover:bg-orange-500/30 transition-colors duration-200 border border-orange-500/30"
                     >
-                      Talk (by me)
+                      🎤 Talk
                     </a>
                   )}
                   {pub.talk_2 && (
@@ -135,9 +135,9 @@ export default function Publications() {
                       href={pub.talk_2}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-red-300 hover:underline"
+                      className="px-3 py-1.5 bg-red-500/20 text-red-300 rounded-lg hover:bg-red-500/30 transition-colors duration-200 border border-red-500/30"
                     >
-                      Talk (by coauthor)
+                      🎤 Talk (coauthor)
                     </a>
                   )}
                 </div>
@@ -146,18 +146,18 @@ export default function Publications() {
           ))}
         </div>
 
-        <div className="mt-10 flex items-center text-gray-400">
-          <span>For a full list see&nbsp;</span>
+        <div className="mt-8 pt-6 border-t border-gray-700/50 flex items-center text-gray-400">
+          <span className="text-lg">For a full list see&nbsp;</span>
           <a
             href="https://scholar.google.com/citations?user=BA8bBVkAAAAJ"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center text-blue-400 hover:underline transition-colors duration-200"
+            className="inline-flex items-center text-blue-400 hover:text-blue-300 font-semibold transition-all duration-200 hover:gap-2 gap-1"
           >
             Google Scholar
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              className="w-4 h-4 ml-1"
+              className="w-5 h-5"
               fill="none"
               viewBox="0 0 24 24"
               stroke="currentColor"

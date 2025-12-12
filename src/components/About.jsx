@@ -2,9 +2,10 @@ import TextLink from "./TextLink";
 
 export default function About() {
   return (
-    <section id="about" className="py-6 bg-gray-900 text-white">
-      <div className="px-4">
-        <p className="text-gray-400">
+    <section id="about" className="py-8 scroll-mt-24">
+      <div className="bg-gray-800/40 backdrop-blur-sm rounded-2xl p-8 md:p-10 border border-gray-700/50 shadow-xl">
+        <h2 className="text-2xl font-bold mb-6 text-gray-100">About</h2>
+        <p className="text-gray-300 leading-relaxed">
           I’m a Principal Researcher at
           {" "}<TextLink href="https://www.microsoft.com/en-us/research/lab/microsoft-research-ai-for-science/">
             Microsoft Research AI for Science
@@ -45,18 +46,18 @@ export default function About() {
           <br /><br />
 
         </p>
-        <div className="flex items-center text-gray-400">
-          <span>For more details&nbsp;</span>
+        <div className="mt-6 pt-6 border-t border-gray-700/50 flex items-center text-gray-400">
+          <span className="text-lg">For more details&nbsp;</span>
           <a
             href="/assets/CV.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center text-blue-400 hover:underline transition-colors duration-200"
+            className="inline-flex items-center text-blue-400 hover:text-blue-300 font-semibold transition-all duration-200 hover:gap-2 gap-1"
           >
             see my full CV
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              className="w-4 h-4 ml-1"
+              className="w-5 h-5"
               fill="none"
               viewBox="0 0 24 24"
               stroke="currentColor"
