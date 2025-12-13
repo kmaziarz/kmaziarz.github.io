@@ -8,7 +8,6 @@ export default function Contact() {
           <span className="text-blue-400 font-semibold bg-gray-700/50 px-2 py-1 rounded">
             [firstname].s.[lastname]@gmail.com
           </span>
-          .
         </p>
         <p className="text-gray-400 mt-4">
           I would not recommend doing so via LinkedIn; I get a lot of messages there and don't check them too often.

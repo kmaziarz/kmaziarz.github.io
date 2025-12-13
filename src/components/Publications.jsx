@@ -146,7 +146,7 @@ export default function Publications() {
           ))}
         </div>
 
-        <div className="mt-8 pt-6 border-t border-gray-700/50 flex items-center text-gray-400">
+        <div className="mt-8 pt-6 border-t border-gray-700/50 text-gray-400">
           <span className="text-lg">For a full list see&nbsp;</span>
           <a
             href="https://scholar.google.com/citations?user=BA8bBVkAAAAJ"

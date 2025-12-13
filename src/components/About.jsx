@@ -46,7 +46,7 @@ export default function About() {
           <br /><br />
 
         </p>
-        <div className="mt-6 pt-6 border-t border-gray-700/50 flex items-center text-gray-400">
+        <div className="mt-6 pt-6 border-t border-gray-700/50 text-gray-400">
           <span className="text-lg">For more details&nbsp;</span>
           <a
             href="/assets/CV.pdf"
