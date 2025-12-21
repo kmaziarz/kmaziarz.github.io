@@ -62,9 +62,9 @@ export default function Publications() {
 
   return (
     <section id="publications" className="py-8 scroll-mt-24">
-      <div className="bg-gray-800/40 backdrop-blur-sm rounded-2xl p-8 md:p-10 border border-gray-700/50 shadow-xl">
+      <div className="px-4">
         <h2 className="text-2xl font-bold mb-8 text-gray-100">
-          Publications
+          Papers
         </h2>
 
         <div className="space-y-6">

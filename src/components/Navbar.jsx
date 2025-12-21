@@ -9,7 +9,7 @@ export default function Navbar() {
         </li>
         <li>
           <a href="#publications" className="px-4 py-2 rounded-lg bg-gray-800/50 hover:bg-green-500/20 hover:text-green-400 transition-all duration-300 inline-block border border-transparent hover:border-green-500/30">
-            Publications
+            Papers
           </a>
         </li>
         <li>
