@@ -2,7 +2,7 @@ import photo from "../assets/photo.jpg";
 
 export default function Hero() {
   return (
-    <div className="px-6 py-12 flex flex-col md:flex-row items-center md:items-start gap-8 bg-gradient-to-r from-gray-800/50 to-transparent rounded-2xl backdrop-blur-sm">
+    <div className="px-6 py-12 flex flex-col md:flex-row items-center gap-8 bg-gradient-to-r from-gray-800/50 to-transparent rounded-2xl backdrop-blur-sm">
       <img
         src={photo}
         alt="Krzysztof Maziarz"
@@ -15,7 +15,6 @@ export default function Hero() {
         <p className="text-xl text-gray-300 mb-2">
           Principal Researcher&nbsp;@ <span className="inline-block">Microsoft&nbsp;Research</span> <span className="inline-block">AI&nbsp;for&nbsp;Science</span>
         </p>
-        <p className="text-lg text-gray-400 italic">I teach machines to do science</p>
       </div>
     </div>
   );

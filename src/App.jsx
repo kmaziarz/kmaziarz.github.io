@@ -20,7 +20,7 @@ export default function App() {
         <Contact />
         <footer className="mt-16 py-8 text-sm text-gray-500 border-t border-gray-800">
           <div className="text-center">
-            &copy; {new Date().getFullYear()} Vibe coded with Copilot by yours truly
+            &copy; {new Date().getFullYear()} Vibe coded by yours truly
           </div>
         </footer>
       </main>

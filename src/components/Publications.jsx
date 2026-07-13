@@ -28,7 +28,7 @@ export default function Publications() {
     {
       title: "Retrosynthetic Planning with Dual Value Networks",
       authors: "G. Liu, D. Xue, S. Xie, Y. Xia, A. Tripp, K. Maziarz, M. Segler, T. Qin, Z. Zhang, TY. Liu",
-      description: "Advocates for separating the synthesis model for predicting valid rections (such as RetroChimera) from the search policy selecting among them. Presents PDVN — a framework built on that idea — where the policy is trained with RL from past searches (similarly to AlphaGo).",
+      description: "Advocates for separating the synthesis model for predicting valid reactions (such as RetroChimera) from the search policy selecting among them. Presents PDVN — a framework built on that idea — where the policy is trained with RL from past searches (similarly to AlphaGo).",
       conference: "ICML",
       link: "https://arxiv.org/abs/2301.13755",
     },
@@ -56,7 +56,7 @@ export default function Publications() {
       authors: "N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. Le, G. Hinton, J. Dean",
       description: "Scales up sparse Mixture-of-Experts models for language modelling and machine translation. Demonstrates improving results for 60B+ parameters already in the pre-Transformer era (2016).",
       conference: "ICLR",
-      link: "https://arxiv.org/abs/2412.05269",
+      link: "https://arxiv.org/abs/1701.06538",
     },
   ];
 
