@@ -5,38 +5,51 @@ export default function About() {
     <section id="about" className="py-8 scroll-mt-24">
       <div className="px-4">
         <p className="text-gray-300 leading-relaxed">
-          I’m a Principal Researcher at
-          {" "}<TextLink href="https://www.microsoft.com/en-us/research/lab/microsoft-research-ai-for-science/">
-            Microsoft Research AI for Science
+          I'm an ML Researcher at
+          {" "}<TextLink href="https://www.janestreet.com/join-jane-street/machine-learning/">
+            Jane Street
           </TextLink>
-          , where I’m applying Deep Learning to advance scientific discovery.
-          Currently I'm working on
-          {" "}<TextLink href="https://en.wikipedia.org/wiki/Retrosynthetic_analysis">
-            retrosynthesis
-          </TextLink>{" "}
-          — the task of planning chemical reaction recipes to obtain complex drugs from simple building blocks.
-          Earlier I worked on generative models of drug molecules — applied at
-          {" "}<TextLink href="https://www.novartis.com/">
-            Novartis
-          </TextLink>{" "}
-          with 150+ synthesized candidates —
-          and few-shot molecular property prediction using meta-learning.
+          , where I am working on large-scale ML for trading.
           I'm also serving as an Area Chair for
-          {" "}<TextLink href="https://neurips.cc/">NeurIPS</TextLink>{" "}
+          {" "}<TextLink href="https://neurips.cc/">NeurIPS</TextLink>,
+          {" "}<TextLink href="https://icml.cc/">ICML</TextLink>{" "}
           and
-          {" "}<TextLink href="https://icml.cc/">ICML</TextLink>.
+          {" "}<TextLink href="https://iclr.cc/">ICLR</TextLink>.
 
           <br /><br />
 
-          Before joining MSR I studied Theoretical Computer Science at
-          {" "}<TextLink href="https://en.wikipedia.org/wiki/Jagiellonian_University">Jagiellonian University</TextLink>{" "}
-          in Cracow, and interned at
+          Before Jane Street, I was a Principal Researcher at
+          {" "}<TextLink href="https://www.microsoft.com/en-us/research/lab/microsoft-research-ai-for-science/">
+            Microsoft Research AI for Science
+          </TextLink>.
+          My work on
+          {" "}<TextLink href="https://en.wikipedia.org/wiki/Retrosynthetic_analysis">
+            retrosynthesis
+          </TextLink>{" "}
+          was
+          {" "}<TextLink href="https://www.nature.com/articles/s41586-026-11160-9">published in Nature</TextLink>{" "}
+          and deployed at
+          {" "}<TextLink href="https://www.gsk.com/">GSK</TextLink>.
+          I also developed generative models of molecules, which were used by
+          {" "}<TextLink href="https://www.novartis.com/">
+            Novartis
+          </TextLink> with 150+ synthesized proposals.
+
+          <br /><br />
+
+          Before this, I studied Theoretical Computer Science at
+          {" "}<TextLink href="https://en.wikipedia.org/wiki/Jagiellonian_University">Jagiellonian University</TextLink>{" "}, and interned at
           {" "}<TextLink href="https://deepmind.google/">Google Brain</TextLink>
           ,
           {" "}<TextLink href="https://tensorflight.com/">Tensorflight</TextLink>{" "}
           and
           {" "}<TextLink href="https://www.janestreet.com/">Jane Street</TextLink>.
-          Among other things, I worked on Mixture-of-Experts models, architecture search, multi-task learning and computer vision.
+          Among other things, I co-authored
+          {" "}<TextLink href="https://arxiv.org/abs/1701.06538">the original sparsely-gated MoE paper</TextLink>, and worked on
+          {" "}<TextLink href="https://arxiv.org/abs/1811.09828">architecture search</TextLink>,
+          {" "}<TextLink href="https://arxiv.org/abs/1910.04915">multi-task learning</TextLink>{" "}
+          and
+          {" "}<TextLink href="https://arxiv.org/abs/2008.10041">computer vision</TextLink>.
           I also had
           {" "}<TextLink href="https://cphof.org/profile/topcoder:krismaz">some success in competitive programming</TextLink>
           , advancing to the finals of Facebook HackerCup (top-25 worldwide), Distributed Google CodeJam (top-20 worldwide) and Google HashCode, and ranking 14th and 34th at the ACM ICPC finals.
@@ -46,7 +59,7 @@ export default function About() {
 
         </p>
         <div className="mt-6 pt-6 border-t border-gray-700/50 text-gray-400">
-          <span className="text-lg">For more details&nbsp;</span>
+          <span className="text-base">For more details&nbsp;</span>
           <a
             href="/assets/CV.pdf"
             target="_blank"

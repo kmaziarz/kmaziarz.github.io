@@ -13,7 +13,7 @@ export default function Hero() {
           Krzysztof Maziarz
         </h1>
         <p className="text-xl text-gray-300 mb-2">
-          Principal Researcher&nbsp;@ <span className="inline-block">Microsoft&nbsp;Research</span> <span className="inline-block">AI&nbsp;for&nbsp;Science</span>
+          Machine Learning Researcher&nbsp;@ <span className="inline-block">Jane&nbsp;Street</span>
         </p>
       </div>
     </div>

@@ -2,10 +2,10 @@ export default function Publications() {
   const publications = [
     {
       title: "Chemist-aligned retrosynthesis by ensembling diverse inductive bias models",
-      authors: "K. Maziarz, G. Liu, H. Misztela, A. Kornev, P. Gaiński, H. Hoefling, M. Fortunato, R. Gupta, M. Segler",
+      authors: "K. Maziarz, G. Liu, F. Pultar, J. Gardner, T. Gensch, J. Helie, H. Misztela, A. Tripp, J. Li, A. Kornev, P. Gaiński, H. Hoefling, M. Fortunato, R. Gupta, A. Baxter, D. Poole, J. Elward, A. Krzyzanowski, P. Pogány, S. Pickett, I. Wall, C. Bishop, P. Humphreys, J. Lumley, M. Wiesenfeldt, M. Segler",
       description: "Presents RetroChimera: a model predicting reactions to synthesize a given molecule. It fuses two modules: one based on symbolic graph rewriting, and one on a large Transformer. In blind eval by chemists, outputs from RetroChimera are preferred over real patented reactions.",
-      conference: "preprint",
-      link: "https://arxiv.org/abs/2412.05269",
+      conference: "Nature",
+      link: "https://www.nature.com/articles/s41586-026-11160-9",
       talk: "https://www.youtube.com/watch?v=hfULoWinFY4",
       talk_2: "https://www.microsoft.com/en-us/research/articles/chimera-accurate-synthesis-prediction-by-ensembling-models-with-diverse-induction-biases/",
     },
@@ -147,7 +147,7 @@ export default function Publications() {
         </div>
 
         <div className="mt-8 pt-6 border-t border-gray-700/50 text-gray-400">
-          <span className="text-lg">For a full list see&nbsp;</span>
+          <span className="text-base">For a full list see&nbsp;</span>
           <a
             href="https://scholar.google.com/citations?user=BA8bBVkAAAAJ"
             target="_blank"
